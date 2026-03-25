@@ -1,13 +1,379 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + JS</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Morgan — AI · Scripts · Marketing · Web</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Mono:wght@300;400;500&family=Outfit:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+
+  <!-- ===================== CURSOR (desktop only) ===================== -->
+  <div id="cursor-wrap">
+    <div class="c-dot"  id="cDot"></div>
+    <div class="c-glow" id="cGlow"></div>
+  </div>
+  <div class="c-spotlight" id="cSpot"></div>
+
+  <!-- ===================== THEME TOGGLE ===================== -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☀️</button>
+
+  <!-- ===================== BACKGROUND LAYERS ===================== -->
+  <div class="bg-mesh"></div>
+  <div class="bg-noise"></div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav>
+    <div class="nav-logo">Alex Morgan</div>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#process">Process</a>
+      <a href="#testimonials">Reviews</a>
+    </div>
+    <div class="nav-right">
+      <a href="#contact" class="nav-cta">Let's Talk</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="nav-mobile-drawer" id="mobileDrawer">
+    <a href="#services"     class="mob-link">Services</a>
+    <a href="#work"         class="mob-link">Work</a>
+    <a href="#about"        class="mob-link">About</a>
+    <a href="#process"      class="mob-link">Process</a>
+    <a href="#testimonials" class="mob-link">Reviews</a>
+    <a href="#contact"      class="mob-link">Let's Talk →</a>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-eyebrow">Available for projects · Remote & Global</div>
+    <h1 class="hero-title">
+      Crafting the<br>
+      <em>Digital Future</em><br>
+      One Pixel at a Time
+    </h1>
+    <p class="hero-desc">
+      I blend AI generation, compelling scripts, data-driven marketing, and clean web development
+      into experiences that convert visitors into customers.
+    </p>
+    <div class="hero-actions">
+      <a href="#work"    class="btn-primary">View My Work</a>
+      <a href="#contact" class="btn-secondary">Start a Project</a>
+    </div>
+    <div class="hero-tags">
+      <div class="tag">AI Generation</div>
+      <div class="tag">Script Writing</div>
+      <div class="tag">Marketing</div>
+      <div class="tag">Web Dev</div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      Scroll to explore
+    </div>
+  </section>
+
+  <!-- ===================== STATS BAR ===================== -->
+  <div class="stats-bar reveal">
+    <div class="stat">
+      <div class="stat-num" data-count="120">0</div>
+      <div class="stat-label">Projects Delivered</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-count="98">0</div>
+      <div class="stat-label">Client Satisfaction %</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-count="5">0</div>
+      <div class="stat-label">Years of Experience</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-count="40">0</div>
+      <div class="stat-label">Brands Elevated</div>
+    </div>
+  </div>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section id="services">
+    <div class="section-label reveal">What I Do</div>
+    <h2 class="section-title reveal">Services That <em>Move</em> the Needle</h2>
+    <div class="services-grid reveal">
+
+      <div class="service-card">
+        <span class="service-num">01</span>
+        <span class="service-icon">✦</span>
+        <div class="service-title">AI Generation</div>
+        <p class="service-desc">Harnessing cutting-edge AI tools — Midjourney, DALL·E, Sora, RunwayML, Stable Diffusion — to create visual assets, video content, and creative systems that scale your brand effortlessly.</p>
+        <div class="service-tags">
+          <span class="service-tag">Midjourney</span>
+          <span class="service-tag">Runway</span>
+          <span class="service-tag">DALL·E</span>
+          <span class="service-tag">Stable Diffusion</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <span class="service-num">02</span>
+        <span class="service-icon">◈</span>
+        <div class="service-title">Script Writing</div>
+        <p class="service-desc">From YouTube long-form to 30-second reels, from podcast intros to brand narratives — scripts that hook in the first 3 seconds and hold attention until the very last word.</p>
+        <div class="service-tags">
+          <span class="service-tag">YouTube</span>
+          <span class="service-tag">Short-form</span>
+          <span class="service-tag">Ad Copy</span>
+          <span class="service-tag">Podcast</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <span class="service-num">03</span>
+        <span class="service-icon">⬡</span>
+        <div class="service-title">Digital Marketing</div>
+        <p class="service-desc">ROI-obsessed strategies across SEO, paid ads, social media, and email funnels. I don't just drive traffic — I build systems that turn strangers into loyal customers.</p>
+        <div class="service-tags">
+          <span class="service-tag">SEO</span>
+          <span class="service-tag">Google Ads</span>
+          <span class="service-tag">Meta Ads</span>
+          <span class="service-tag">Email Funnels</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <span class="service-num">04</span>
+        <span class="service-icon">⬗</span>
+        <div class="service-title">Web Development</div>
+        <p class="service-desc">Fast, beautiful, conversion-optimized websites. Built with clean code, obsessive attention to UX, and performance that Google and users both love.</p>
+        <div class="service-tags">
+          <span class="service-tag">React</span>
+          <span class="service-tag">Next.js</span>
+          <span class="service-tag">Node.js</span>
+          <span class="service-tag">Webflow</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== WORK ===================== -->
+  <section id="work" style="padding-top: 0;">
+    <div class="section-label reveal">Portfolio</div>
+    <h2 class="section-title reveal">Selected <em>Projects</em></h2>
+    <div class="work-grid reveal">
+
+      <div class="work-card">
+        <div class="work-card-bg"></div>
+        <div class="work-card-pattern"></div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-type">AI Generation · Brand</div>
+          <div class="work-name">NovaBrand Visual Identity</div>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <div class="work-card-bg"></div>
+        <div class="work-card-pattern"></div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-type">Web Development · SaaS</div>
+          <div class="work-name">Flowmetric Dashboard</div>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <div class="work-card-bg"></div>
+        <div class="work-card-pattern"></div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-type">Marketing · E-commerce</div>
+          <div class="work-name">LuxLeaf Growth Campaign</div>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <div class="work-card-bg"></div>
+        <div class="work-card-pattern"></div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-type">Script Writing · YouTube</div>
+          <div class="work-name">TechTalks Series — 2M Views</div>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <div class="work-card-bg"></div>
+        <div class="work-card-pattern"></div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-type">AI + Marketing · Startup</div>
+          <div class="work-name">Auri AI Launch Campaign</div>
+        </div>
+      </div>
+
+      <div class="work-card">
+        <div class="work-card-bg"></div>
+        <div class="work-card-pattern"></div>
+        <div class="work-card-overlay"></div>
+        <div class="work-card-content">
+          <div class="work-type">Web Dev · Portfolio</div>
+          <div class="work-name">Stellar Architecture Studio</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about">
+    <div class="about-layout">
+
+      <div class="about-visual reveal">
+        <div class="about-frame">
+          <div class="about-inner">
+            <div class="about-inner-grid"></div>
+            <div class="about-inner-glow"></div>
+            <div class="about-quote">"I build at the intersection of technology, creativity, and strategy."</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">The Mind <em>Behind</em> the Work</h2>
+        <p>I'm a multi-disciplinary digital creator who thrives where creativity meets technology. With a background spanning AI tooling, content strategy, performance marketing, and full-stack development, I bring a rare 360° perspective to every project.</p>
+        <p>My work has helped startups launch, brands grow, and creators build audiences in the millions. I believe the best digital experiences are invisible — they simply feel right.</p>
+        <div class="skills-list">
+          <div class="skill-item"><div class="skill-dot purple"></div>Prompt Engineering</div>
+          <div class="skill-item"><div class="skill-dot cyan"></div>Conversion Copywriting</div>
+          <div class="skill-item"><div class="skill-dot amber"></div>Funnel Architecture</div>
+          <div class="skill-item"><div class="skill-dot purple"></div>React / Next.js</div>
+          <div class="skill-item"><div class="skill-dot cyan"></div>Video Script Strategy</div>
+          <div class="skill-item"><div class="skill-dot amber"></div>Brand Storytelling</div>
+          <div class="skill-item"><div class="skill-dot purple"></div>SEO & Paid Media</div>
+          <div class="skill-item"><div class="skill-dot cyan"></div>AI Workflow Automation</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== PROCESS ===================== -->
+  <section id="process" style="background: var(--surface);">
+    <div class="section-label reveal" style="text-align: center;">How I Work</div>
+    <h2 class="section-title reveal" style="text-align: center; max-width: 600px; margin: 0 auto 80px;">
+      A <em>Proven</em> Process That Delivers
+    </h2>
+    <div class="process-steps reveal">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <div class="step-title">Discovery</div>
+        <p class="step-desc">Deep dive into your goals, audience, and competitive landscape. No assumptions — only insights.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <div class="step-title">Strategy</div>
+        <p class="step-desc">Build a clear roadmap — channels, messaging, tech stack — tailored to your specific outcome.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <div class="step-title">Execution</div>
+        <p class="step-desc">Fast, iterative builds with regular check-ins. Quality at speed without the bloat.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <div class="step-title">Optimize</div>
+        <p class="step-desc">Data-driven refinement post-launch. We measure, learn, and compound results over time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section id="testimonials">
+    <div class="section-label reveal" style="text-align: center;">Client Love</div>
+    <h2 class="section-title reveal" style="text-align: center; max-width: 600px; margin: 0 auto 60px;">
+      What People <em>Say</em>
+    </h2>
+    <div class="testi-grid reveal">
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Alex transformed our content strategy from zero to over 2 million views in 6 months. The scripts were fire — every single one."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">JR</div>
+          <div>
+            <div class="testi-name">James Rivera</div>
+            <div class="testi-role">Founder, TechTalks Media</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"The website Alex built for us doubled our conversion rate in the first month. Clean, fast, and beautiful. Exactly what we needed."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SP</div>
+          <div>
+            <div class="testi-name">Sophia Park</div>
+            <div class="testi-role">CEO, Flowmetric SaaS</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Our AI-generated brand visuals got featured in three industry publications. Alex's prompt engineering is on another level entirely."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">ML</div>
+          <div>
+            <div class="testi-name">Marcus Lee</div>
+            <div class="testi-role">Creative Director, NovaBrand</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section id="contact" class="cta-section">
+    <div class="cta-bg"></div>
+    <div class="section-label" style="position: relative;">Ready When You Are</div>
+    <h2 class="section-title" style="position: relative;">
+      Let's Build Something<br><em>Extraordinary</em>
+    </h2>
+    <p class="cta-desc" style="position: relative;">
+      Whether you need AI-powered content, a new website, or a full marketing system — let's talk about what's possible.
+    </p>
+    <div style="position: relative; display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+      <a href="mailto:alex@example.com" class="btn-primary">Start a Conversation</a>
+      <a href="#work" class="btn-secondary">Browse More Work</a>
+    </div>
+    <a href="mailto:alex@example.com" class="cta-email">alex@example.com</a>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="footer-copy">© 2025 Alex Morgan · All Rights Reserved</div>
+    <div class="footer-socials">
+      <a href="#">LinkedIn</a>
+      <a href="#">Twitter/X</a>
+      <a href="#">Instagram</a>
+      <a href="#">Dribbble</a>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="/src/main.js"></script>
+</body>
 </html>
